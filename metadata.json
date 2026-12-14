@@ -1,0 +1,6 @@
+{
+  "name": "HearthLocal",
+  "description": "Offline SillyTavern-compatible local roleplay studio connecting Ollama, ComfyUI, local TTS/STT, Lorebooks, and PerGens procedural plugins without internet access.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
